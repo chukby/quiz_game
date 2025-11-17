@@ -1,0 +1,8 @@
+[project]
+name = "quiz-game"
+version = "0.1.0"
+description = "A simple quiz game application."
+authors = [{name = "Joseph", email = "chukby@gmail.com"}]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
